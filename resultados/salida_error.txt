@@ -1,0 +1,1 @@
+Error: Linea 3: la visita debe ser > 0 y el interes entre 1 y 10.

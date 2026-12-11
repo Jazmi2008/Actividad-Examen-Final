@@ -1,0 +1,19 @@
+# Tiempo muy corto: ningun lugar cabe
+TIEMPO 20
+INICIO Plaza
+HORA_INICIO 09:00
+
+LUGAR Museo 60 8
+LUGAR Catedral 30 7
+LUGAR Mirador 45 9
+LUGAR Mercado 40 6
+LUGAR Parque 50 5
+
+CAMINO Plaza Museo 10
+CAMINO Plaza Catedral 8
+CAMINO Plaza Mercado 5
+CAMINO Museo Mirador 25
+CAMINO Museo Catedral 6
+CAMINO Catedral Mirador 18
+CAMINO Mirador Parque 15
+CAMINO Mercado Parque 20

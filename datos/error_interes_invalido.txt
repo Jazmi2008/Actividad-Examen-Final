@@ -1,0 +1,4 @@
+TIEMPO 240
+INICIO Plaza
+LUGAR Museo 60 15
+CAMINO Plaza Museo 10

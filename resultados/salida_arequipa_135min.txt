@@ -1,0 +1,40 @@
+=== KUSI NAN: planificador de itinerarios ===
+Mapa: 6 lugares (incluye el inicio), 8 caminos
+Inicio: Plaza_de_Armas | Tiempo disponible: 135 min | Hora de inicio: 09:00
+
+BFS: todos los lugares son alcanzables desde Plaza_de_Armas.
+
+Tiempos minimos de viaje desde Plaza_de_Armas (Dijkstra):
+  Catedral: 3 min
+  Santa_Catalina: 10 min
+  Mercado_San_Camilo: 12 min
+  Museo_Santuarios: 17 min
+  Mirador_Yanahuara: 25 min
+
+--- Voraz (greedy) ---
+ 1. Catedral  llega 09:03  visita 30 min  sale 09:33  (+6 pts)
+ 2. Mirador_Yanahuara  llega 10:01  visita 40 min  sale 10:41  (+9 pts)
+Ruta: Plaza_de_Armas -> Catedral -> Mirador_Yanahuara
+Lugares visitados: 2 | Tiempo usado: 101 de 135 min | Sobrante: 34 min | Puntaje total: 15
+Tiempo de ejecucion: 0.001 ms | Operaciones: 12
+
+--- Busqueda exhaustiva ---
+ 1. Museo_Santuarios  llega 09:17  visita 60 min  sale 10:17  (+8 pts)
+ 2. Mirador_Yanahuara  llega 10:35  visita 40 min  sale 11:15  (+9 pts)
+Ruta: Plaza_de_Armas -> Museo_Santuarios -> Mirador_Yanahuara
+Lugares visitados: 2 | Tiempo usado: 135 de 135 min | Sobrante: 0 min | Puntaje total: 17
+Tiempo de ejecucion: 0.001 ms | Operaciones: 17
+
+--- Programacion dinamica ---
+ 1. Museo_Santuarios  llega 09:17  visita 60 min  sale 10:17  (+8 pts)
+ 2. Mirador_Yanahuara  llega 10:35  visita 40 min  sale 11:15  (+9 pts)
+Ruta: Plaza_de_Armas -> Museo_Santuarios -> Mirador_Yanahuara
+Lugares visitados: 2 | Tiempo usado: 135 de 135 min | Sobrante: 0 min | Puntaje total: 17
+Tiempo de ejecucion: 0.002 ms | Operaciones: 53
+
+=== COMPARACION ===
+Algoritmo                Puntos  Tiempo usado  Operaciones  Tiempo (ms)
+Voraz (greedy)               15           101           12        0.001
+Busqueda exhaustiva          17           135           17        0.001
+Programacion dinamica        17           135           53        0.002
+El voraz obtuvo 15 de 17 puntos posibles (88.2% del optimo).

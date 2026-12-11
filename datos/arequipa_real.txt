@@ -1,0 +1,27 @@
+# Centro historico de Arequipa: 7 lugares con tiempos ESTIMADOS (aproximados, no medidos)
+# Visitas en minutos, interes de 1 a 10, caminos en minutos
+TIEMPO 300
+INICIO "Plaza de Armas"
+HORA_INICIO 09:00
+
+LUGAR "Catedral de Arequipa" 30 7
+LUGAR "Iglesia de la Compania" 25 7
+LUGAR "Monasterio de Santa Catalina" 90 10
+LUGAR "Museo Santuarios Andinos" 60 8
+LUGAR "Mirador de Yanahuara" 45 9
+LUGAR "Mercado San Camilo" 40 5
+LUGAR "Mansion del Fundador" 50 6
+
+CAMINO "Plaza de Armas" "Catedral de Arequipa" 2
+CAMINO "Plaza de Armas" "Iglesia de la Compania" 3
+CAMINO "Catedral de Arequipa" "Iglesia de la Compania" 3
+CAMINO "Plaza de Armas" "Monasterio de Santa Catalina" 8
+CAMINO "Iglesia de la Compania" "Monasterio de Santa Catalina" 6
+CAMINO "Monasterio de Santa Catalina" "Museo Santuarios Andinos" 7
+CAMINO "Plaza de Armas" "Museo Santuarios Andinos" 12
+CAMINO "Plaza de Armas" "Mercado San Camilo" 10
+CAMINO "Mercado San Camilo" "Museo Santuarios Andinos" 9
+CAMINO "Plaza de Armas" "Mirador de Yanahuara" 25
+CAMINO "Museo Santuarios Andinos" "Mirador de Yanahuara" 18
+CAMINO "Mirador de Yanahuara" "Mansion del Fundador" 15
+CAMINO "Plaza de Armas" "Mansion del Fundador" 30

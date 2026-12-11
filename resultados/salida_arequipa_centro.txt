@@ -1,0 +1,46 @@
+=== KUSI NAN: planificador de itinerarios ===
+Mapa: 6 lugares (incluye el inicio), 8 caminos
+Inicio: Plaza_de_Armas | Tiempo disponible: 240 min | Hora de inicio: 09:00
+
+BFS: todos los lugares son alcanzables desde Plaza_de_Armas.
+
+Tiempos minimos de viaje desde Plaza_de_Armas (Dijkstra):
+  Catedral: 3 min
+  Santa_Catalina: 10 min
+  Mercado_San_Camilo: 12 min
+  Museo_Santuarios: 17 min
+  Mirador_Yanahuara: 25 min
+
+--- Voraz (greedy) ---
+ 1. Catedral  llega 09:03  visita 30 min  sale 09:33  (+6 pts)
+ 2. Mirador_Yanahuara  llega 10:01  visita 40 min  sale 10:41  (+9 pts)
+ 3. Museo_Santuarios  llega 10:59  visita 60 min  sale 11:59  (+8 pts)
+ 4. Mercado_San_Camilo  llega 12:08  visita 45 min  sale 12:53  (+5 pts)
+Ruta: Plaza_de_Armas -> Catedral -> Mirador_Yanahuara -> Museo_Santuarios -> Mercado_San_Camilo
+Lugares visitados: 4 | Tiempo usado: 233 de 240 min | Sobrante: 7 min | Puntaje total: 28
+Tiempo de ejecucion: 0.001 ms | Operaciones: 15
+
+--- Busqueda exhaustiva ---
+ 1. Catedral  llega 09:03  visita 30 min  sale 09:33  (+6 pts)
+ 2. Mercado_San_Camilo  llega 09:48  visita 45 min  sale 10:33  (+5 pts)
+ 3. Museo_Santuarios  llega 10:42  visita 60 min  sale 11:42  (+8 pts)
+ 4. Mirador_Yanahuara  llega 12:00  visita 40 min  sale 12:40  (+9 pts)
+Ruta: Plaza_de_Armas -> Catedral -> Mercado_San_Camilo -> Museo_Santuarios -> Mirador_Yanahuara
+Lugares visitados: 4 | Tiempo usado: 220 de 240 min | Sobrante: 20 min | Puntaje total: 28
+Tiempo de ejecucion: 0.005 ms | Operaciones: 88
+
+--- Programacion dinamica ---
+ 1. Catedral  llega 09:03  visita 30 min  sale 09:33  (+6 pts)
+ 2. Mercado_San_Camilo  llega 09:48  visita 45 min  sale 10:33  (+5 pts)
+ 3. Museo_Santuarios  llega 10:42  visita 60 min  sale 11:42  (+8 pts)
+ 4. Mirador_Yanahuara  llega 12:00  visita 40 min  sale 12:40  (+9 pts)
+Ruta: Plaza_de_Armas -> Catedral -> Mercado_San_Camilo -> Museo_Santuarios -> Mirador_Yanahuara
+Lugares visitados: 4 | Tiempo usado: 220 de 240 min | Sobrante: 20 min | Puntaje total: 28
+Tiempo de ejecucion: 0.003 ms | Operaciones: 141
+
+=== COMPARACION ===
+Algoritmo                Puntos  Tiempo usado  Operaciones  Tiempo (ms)
+Voraz (greedy)               28           233           15        0.001
+Busqueda exhaustiva          28           220           88        0.005
+Programacion dinamica        28           220          141        0.003
+El voraz encontro la solucion optima (28 puntos).

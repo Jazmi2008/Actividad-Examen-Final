@@ -1,0 +1,53 @@
+=== KUSI NAN: planificador de itinerarios ===
+Mapa: 7 lugares (incluye el inicio), 8 caminos
+Inicio: Plaza | Tiempo disponible: 240 min | Hora de inicio: 09:00
+
+BFS: AVISO, no se puede llegar a: Cascada (se ignoran).
+
+Tiempos minimos de viaje desde Plaza (Dijkstra):
+  Museo: 10 min
+  Catedral: 8 min
+  Mirador: 26 min
+  Mercado: 5 min
+  Parque: 25 min
+
+--- Voraz (greedy) ---
+
+Paso 1: desde Plaza (tiempo usado 0 de 240 min)
+  Museo: viaje 10 + visita 60 = 70 min, interes 8, razon 0.114
+  Catedral: viaje 8 + visita 30 = 38 min, interes 7, razon 0.184
+  Mirador: viaje 26 + visita 45 = 71 min, interes 9, razon 0.127
+  Mercado: viaje 5 + visita 40 = 45 min, interes 6, razon 0.133
+  Parque: viaje 25 + visita 50 = 75 min, interes 5, razon 0.067
+  -> Elige Catedral (tiempo usado 38, puntos 7)
+
+Paso 2: desde Catedral (tiempo usado 38 de 240 min)
+  Museo: viaje 6 + visita 60 = 66 min, interes 8, razon 0.121
+  Mirador: viaje 18 + visita 45 = 63 min, interes 9, razon 0.143
+  Mercado: viaje 13 + visita 40 = 53 min, interes 6, razon 0.113
+  Parque: viaje 33 + visita 50 = 83 min, interes 5, razon 0.060
+  -> Elige Mirador (tiempo usado 101, puntos 16)
+
+Paso 3: desde Mirador (tiempo usado 101 de 240 min)
+  Museo: viaje 24 + visita 60 = 84 min, interes 8, razon 0.095
+  Mercado: viaje 31 + visita 40 = 71 min, interes 6, razon 0.085
+  Parque: viaje 15 + visita 50 = 65 min, interes 5, razon 0.077
+  -> Elige Museo (tiempo usado 185, puntos 24)
+
+Paso 4: desde Museo (tiempo usado 185 de 240 min)
+  Mercado: viaje 15 + visita 40 = 55 min, interes 6, razon 0.109
+  Parque: viaje 35 + visita 50 = 85 min, interes 5 -> no cabe
+  -> Elige Mercado (tiempo usado 240, puntos 30)
+
+Paso 5: desde Mercado (tiempo usado 240 de 240 min)
+  Parque: viaje 20 + visita 50 = 70 min, interes 5 -> no cabe
+  -> Ningun lugar cabe en el tiempo restante. Fin.
+
+ 1. Catedral  llega 09:08  visita 30 min  sale 09:38  (+7 pts)
+ 2. Mirador  llega 09:56  visita 45 min  sale 10:41  (+9 pts)
+ 3. Museo  llega 11:05  visita 60 min  sale 12:05  (+8 pts)
+ 4. Mercado  llega 12:20  visita 40 min  sale 13:00  (+6 pts)
+Ruta: Plaza -> Catedral -> Mirador -> Museo -> Mercado
+Lugares visitados: 4 | Tiempo usado: 240 de 240 min | Sobrante: 0 min | Puntaje total: 30
+Tiempo de ejecucion: 0.020 ms | Operaciones: 15
+

@@ -1,0 +1,51 @@
+=== KUSI NAN: planificador de itinerarios ===
+Mapa: 8 lugares (incluye el inicio), 13 caminos
+Inicio: Plaza de Armas | Tiempo disponible: 300 min | Hora de inicio: 09:00
+
+BFS: todos los lugares son alcanzables desde Plaza de Armas.
+
+Tiempos minimos de viaje desde Plaza de Armas (Dijkstra):
+  Catedral de Arequipa: 2 min
+  Iglesia de la Compania: 3 min
+  Monasterio de Santa Catalina: 8 min
+  Museo Santuarios Andinos: 12 min
+  Mirador de Yanahuara: 25 min
+  Mercado San Camilo: 10 min
+  Mansion del Fundador: 30 min
+
+--- Voraz (greedy) ---
+ 1. Iglesia de la Compania  llega 09:03  visita 25 min  sale 09:28  (+7 pts)
+ 2. Catedral de Arequipa  llega 09:31  visita 30 min  sale 10:01  (+7 pts)
+ 3. Mirador de Yanahuara  llega 10:28  visita 45 min  sale 11:13  (+9 pts)
+ 4. Museo Santuarios Andinos  llega 11:31  visita 60 min  sale 12:31  (+8 pts)
+ 5. Mercado San Camilo  llega 12:40  visita 40 min  sale 13:20  (+5 pts)
+Ruta: Plaza de Armas -> Iglesia de la Compania -> Catedral de Arequipa -> Mirador de Yanahuara -> Museo Santuarios Andinos -> Mercado San Camilo
+Lugares visitados: 5 | Tiempo usado: 260 de 300 min | Sobrante: 40 min | Puntaje total: 36
+Tiempo de ejecucion: 0.001 ms | Operaciones: 27
+
+--- Busqueda exhaustiva ---
+ 1. Catedral de Arequipa  llega 09:02  visita 30 min  sale 09:32  (+7 pts)
+ 2. Iglesia de la Compania  llega 09:35  visita 25 min  sale 10:00  (+7 pts)
+ 3. Monasterio de Santa Catalina  llega 10:06  visita 90 min  sale 11:36  (+10 pts)
+ 4. Museo Santuarios Andinos  llega 11:43  visita 60 min  sale 12:43  (+8 pts)
+ 5. Mirador de Yanahuara  llega 13:01  visita 45 min  sale 13:46  (+9 pts)
+Ruta: Plaza de Armas -> Catedral de Arequipa -> Iglesia de la Compania -> Monasterio de Santa Catalina -> Museo Santuarios Andinos -> Mirador de Yanahuara
+Lugares visitados: 5 | Tiempo usado: 286 de 300 min | Sobrante: 14 min | Puntaje total: 41
+Tiempo de ejecucion: 0.053 ms | Operaciones: 1384
+
+--- Programacion dinamica ---
+ 1. Catedral de Arequipa  llega 09:02  visita 30 min  sale 09:32  (+7 pts)
+ 2. Iglesia de la Compania  llega 09:35  visita 25 min  sale 10:00  (+7 pts)
+ 3. Monasterio de Santa Catalina  llega 10:06  visita 90 min  sale 11:36  (+10 pts)
+ 4. Museo Santuarios Andinos  llega 11:43  visita 60 min  sale 12:43  (+8 pts)
+ 5. Mirador de Yanahuara  llega 13:01  visita 45 min  sale 13:46  (+9 pts)
+Ruta: Plaza de Armas -> Catedral de Arequipa -> Iglesia de la Compania -> Monasterio de Santa Catalina -> Museo Santuarios Andinos -> Mirador de Yanahuara
+Lugares visitados: 5 | Tiempo usado: 286 de 300 min | Sobrante: 14 min | Puntaje total: 41
+Tiempo de ejecucion: 0.023 ms | Operaciones: 1108
+
+=== COMPARACION ===
+Algoritmo                Puntos  Tiempo usado  Operaciones  Tiempo (ms)
+Voraz (greedy)               36           260           27        0.001
+Busqueda exhaustiva          41           286         1384        0.053
+Programacion dinamica        41           286         1108        0.023
+El voraz obtuvo 36 de 41 puntos posibles (87.8% del optimo).

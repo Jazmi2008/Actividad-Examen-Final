@@ -1,0 +1,19 @@
+# Mismo mapa de Arequipa con solo 135 minutos (el voraz no llega al optimo)
+TIEMPO 135
+INICIO Plaza_de_Armas
+HORA_INICIO 09:00
+
+LUGAR Catedral 30 6
+LUGAR Santa_Catalina 90 10
+LUGAR Mercado_San_Camilo 45 5
+LUGAR Museo_Santuarios 60 8
+LUGAR Mirador_Yanahuara 40 9
+
+CAMINO Plaza_de_Armas Catedral 3
+CAMINO Plaza_de_Armas Santa_Catalina 10
+CAMINO Plaza_de_Armas Mercado_San_Camilo 12
+CAMINO Catedral Santa_Catalina 8
+CAMINO Santa_Catalina Museo_Santuarios 7
+CAMINO Mercado_San_Camilo Museo_Santuarios 9
+CAMINO Plaza_de_Armas Mirador_Yanahuara 25
+CAMINO Museo_Santuarios Mirador_Yanahuara 18

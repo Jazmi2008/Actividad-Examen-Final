@@ -1,0 +1,46 @@
+=== KUSI NAN: planificador de itinerarios ===
+Mapa: 6 lugares (incluye el inicio), 8 caminos
+Inicio: Plaza | Tiempo disponible: 240 min | Hora de inicio: 09:00
+
+BFS: todos los lugares son alcanzables desde Plaza.
+
+Tiempos minimos de viaje desde Plaza (Dijkstra):
+  Museo: 10 min
+  Catedral: 8 min
+  Mirador: 26 min
+  Mercado: 5 min
+  Parque: 25 min
+
+--- Voraz (greedy) ---
+ 1. Catedral  llega 09:08  visita 30 min  sale 09:38  (+7 pts)
+ 2. Mirador  llega 09:56  visita 45 min  sale 10:41  (+9 pts)
+ 3. Museo  llega 11:05  visita 60 min  sale 12:05  (+8 pts)
+ 4. Mercado  llega 12:20  visita 40 min  sale 13:00  (+6 pts)
+Ruta: Plaza -> Catedral -> Mirador -> Museo -> Mercado
+Lugares visitados: 4 | Tiempo usado: 240 de 240 min | Sobrante: 0 min | Puntaje total: 30
+Tiempo de ejecucion: 0.001 ms | Operaciones: 15
+
+--- Busqueda exhaustiva ---
+ 1. Mercado  llega 09:05  visita 40 min  sale 09:45  (+6 pts)
+ 2. Museo  llega 10:00  visita 60 min  sale 11:00  (+8 pts)
+ 3. Catedral  llega 11:06  visita 30 min  sale 11:36  (+7 pts)
+ 4. Mirador  llega 11:54  visita 45 min  sale 12:39  (+9 pts)
+Ruta: Plaza -> Mercado -> Museo -> Catedral -> Mirador
+Lugares visitados: 4 | Tiempo usado: 219 de 240 min | Sobrante: 21 min | Puntaje total: 30
+Tiempo de ejecucion: 0.005 ms | Operaciones: 113
+
+--- Programacion dinamica ---
+ 1. Mercado  llega 09:05  visita 40 min  sale 09:45  (+6 pts)
+ 2. Museo  llega 10:00  visita 60 min  sale 11:00  (+8 pts)
+ 3. Catedral  llega 11:06  visita 30 min  sale 11:36  (+7 pts)
+ 4. Mirador  llega 11:54  visita 45 min  sale 12:39  (+9 pts)
+Ruta: Plaza -> Mercado -> Museo -> Catedral -> Mirador
+Lugares visitados: 4 | Tiempo usado: 219 de 240 min | Sobrante: 21 min | Puntaje total: 30
+Tiempo de ejecucion: 0.004 ms | Operaciones: 150
+
+=== COMPARACION ===
+Algoritmo                Puntos  Tiempo usado  Operaciones  Tiempo (ms)
+Voraz (greedy)               30           240           15        0.001
+Busqueda exhaustiva          30           219          113        0.005
+Programacion dinamica        30           219          150        0.004
+El voraz encontro la solucion optima (30 puntos).
