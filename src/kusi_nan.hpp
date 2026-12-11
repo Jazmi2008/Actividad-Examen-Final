@@ -1,16 +1,5 @@
-/*
- * Kusi Nan - Planificador de itinerarios turisticos con tiempo limitado
- * Analisis y Diseno de Algoritmos - Proyecto final
- *
- * Este archivo contiene todo lo comun del proyecto:
- *   - estructuras de datos (mapa, lugares, instancia, resultado)
- *   - lectura del archivo de entrada
- *   - BFS (lugares alcanzables) y Dijkstra (tiempos minimos de viaje)
- *   - tres formas de armar el itinerario: voraz, busqueda exhaustiva
- *     (fuerza bruta con backtracking) y programacion dinamica sobre subconjuntos
- *
- * Lo usan kusi_nan.cpp (programa principal) y benchmark.cpp (pruebas experimentales).
- */
+// Kusi Nan - estructuras, lectura del mapa, BFS, Dijkstra y los tres algoritmos
+// (voraz, exhaustiva y programacion dinamica). Lo usan kusi_nan.cpp y benchmark.cpp.
 #ifndef KUSI_NAN_HPP
 #define KUSI_NAN_HPP
 
