@@ -1,19 +1,6 @@
-/*
- * Kusi Nan - pruebas experimentales (benchmark)
- *
- * Genera mapas aleatorios con semillas fijas (los resultados se pueden repetir),
- * ejecuta los algoritmos y mide tiempos, operaciones y calidad de las soluciones.
- *
- * Uso:
- *   ./benchmark resultados/resultados.csv
- *
- * Experimentos:
- *   A) voraz, exhaustiva y programacion dinamica con 6 a 11 lugares
- *   B) voraz contra programacion dinamica con 12 a 18 lugares
- *   C) mapas grandes (100 a 2000 lugares): Dijkstra desde cada lugar + voraz
- *   D) calidad del voraz segun el tiempo disponible
- *   E) peor caso (tiempo de sobra): operaciones medidas contra las de la teoria
- */
+// Kusi Nan - pruebas experimentales: genera mapas aleatorios con semillas fijas
+// y mide tiempos, operaciones y calidad de los algoritmos.
+// Uso: benchmark resultados/resultados.csv
 #include "kusi_nan.hpp"
 #include <cmath>
 
