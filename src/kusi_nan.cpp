@@ -1,21 +1,6 @@
-/*
- * Kusi Nan - Planificador de itinerarios turisticos con tiempo limitado
- * Programa principal: lee un mapa, arma el itinerario y compara los algoritmos.
- *
- * Uso:
- *   ./kusi_nan archivo_del_mapa.txt [-a voraz|exhaustivo|dp|todos] [--pasos]
- *
- *   -a        algoritmo a ejecutar (por defecto: todos)
- *   --pasos   muestra el detalle de cada paso del voraz
- *
- * Formato del archivo (las lineas que empiezan con # son comentarios):
- *   TIEMPO 240                    tiempo total disponible, en minutos
- *   INICIO Plaza                  lugar de partida (no se visita, solo se parte de ahi)
- *   HORA_INICIO 09:00             opcional (por defecto 09:00)
- *   LUGAR Museo 60 8              nombre, minutos de visita, interes del 1 al 10
- *   CAMINO Plaza Museo 10         dos lugares y minutos de viaje (camino en ambos sentidos)
- * Si un nombre tiene espacios se escribe entre comillas: LUGAR "Plaza de Armas" 30 5
- */
+// Kusi Nan - Proyecto final de Analisis y Diseno de Algoritmos
+// Programa principal: lee un mapa desde un archivo de texto y arma el itinerario.
+// Uso: kusi_nan archivo.txt [-a voraz|exhaustivo|dp|todos] [--pasos]
 #include "kusi_nan.hpp"
 
 // hh:mm a partir de minutos desde las 00:00
